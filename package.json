@@ -1,0 +1,17 @@
+{
+  "name": "agy-cli_tools",
+  "version": "1.0.0",
+  "description": "Single-line Chinese Antigravity CLI status bar (tokens, cache hit rate, 3-tier cost estimate, 5h & weekly quota) with one-click agy-fast installer.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kernel-t4sk/agy-cli_tools.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
